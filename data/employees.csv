@@ -1,0 +1,25 @@
+employee_id,department,age,gender,tenure_years,job_level,monthly_salary,attrition,performance_rating,work_arrangement
+E001,Technology,27,Female,1.2,Junior,28000,Yes,3,Hybrid
+E002,Technology,34,Male,5.4,Mid,46000,No,4,Hybrid
+E003,Finance,41,Female,8.1,Senior,62000,No,4,Office
+E004,Finance,29,Male,2.0,Junior,31000,Yes,3,Office
+E005,Human Resources,38,Female,6.7,Mid,43000,No,5,Hybrid
+E006,Operations,25,Male,0.8,Junior,24000,Yes,2,Office
+E007,Operations,46,Female,12.5,Senior,68000,No,4,Office
+E008,Technology,31,Female,3.6,Mid,42000,No,4,Remote
+E009,Sales,28,Male,1.5,Junior,27000,Yes,3,Hybrid
+E010,Sales,36,Female,7.2,Mid,44000,No,4,Remote
+E011,Human Resources,32,Male,4.1,Mid,39000,No,4,Hybrid
+E012,Operations,39,Female,9.0,Senior,59000,No,5,Office
+E013,Technology,24,Female,0.5,Junior,25000,Yes,3,Remote
+E014,Finance,52,Male,16.0,Senior,78000,No,4,Office
+E015,Sales,43,Male,10.4,Senior,65000,No,3,Hybrid
+E016,Technology,37,Male,8.3,Senior,67000,No,5,Remote
+E017,Operations,30,Female,2.8,Mid,36000,Yes,3,Office
+E018,Human Resources,45,Female,11.2,Senior,61000,No,4,Hybrid
+E019,Finance,33,Female,5.0,Mid,45000,No,4,Hybrid
+E020,Sales,26,Female,1.0,Junior,26000,Yes,2,Remote
+E021,Technology,42,Male,13.1,Senior,75000,No,4,Hybrid
+E022,Operations,34,Male,6.2,Mid,41000,No,3,Office
+E023,Finance,27,Female,1.7,Junior,29500,No,3,Hybrid
+E024,Sales,39,Male,8.6,Senior,58000,No,4,Office
